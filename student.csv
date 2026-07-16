@@ -1,0 +1,11 @@
+Student ID,Student Name,Department,Mentor ID,Fees
+101,Alice,CSE,3,85000
+102,Bob,ECE,3,90000
+103,Charlie,ME,,75000
+104,David,CSE,1,95000
+105,Eva,ISE,2,85000
+106,Frank,ECE,3,80000
+107,Grace,CSE,1,95000
+108,Henry,ME,,70000
+109,Ivy,ISE,2,90000
+110,Jack,CSE,1,85000
